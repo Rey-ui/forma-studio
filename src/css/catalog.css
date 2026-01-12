@@ -1,0 +1,139 @@
+.catalog__title {
+  max-width: 555px;
+}
+
+.catalog__content {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  margin-bottom: 150px;
+}
+
+.catalog__form {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+  max-width: 557px;
+  width: 100%;
+}
+.catalog__title-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  max-width: 430px;
+}
+.catalog__form-title {
+  font-weight: 300;
+  font-size: 28px;
+  text-transform: uppercase;
+}
+.catalog__form-text {
+  font-weight: 300;
+  font-size: 18px;
+  text-transform: uppercase;
+}
+.catalog__form-inputs {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+.catalog__form-input {
+  padding: 20px;
+  border: 1px solid #171717;
+  font-weight: 100;
+  width: 100%;
+  font-size: 24px;
+  color: #2b2b2b;
+}
+.catalog__form-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.catalog__form-checkbox {
+  accent-color: #171717;
+  width: 17px;
+  height: 17px;
+  margin: 0;
+}
+.catalog__form-checkbox span {
+  font-weight: 300;
+  font-size: 14px;
+  line-height: 146%;
+  color: #2b2b2b;
+  font-weight: 300;
+}
+.catalog__form-btn {
+  padding: 20px 54px;
+  background: #171717;
+  align-self: start;
+  width: auto;
+  font-size: 18px;
+  text-transform: uppercase;
+  text-align: center;
+  color: #f5f5f5;
+}
+.catalog__gallery-list {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+.catalog__gallery-item img {
+  width: 100%;
+}
+/* =======================adaptive======================== */
+@media (max-width: 1300px) {
+  .catalog__content {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 40px;
+    margin-bottom: 80px;
+  }
+
+  .catalog__form {
+    gap: 35px;
+    max-width: 100%;
+    width: 100%;
+  }
+  .catalog__gallery-list {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+@media (max-width: 740px) {
+  .catalog__content {
+    margin-bottom: 50px;
+  }
+  .catalog__form {
+    gap: 30px;
+  }
+  .catalog__gallery-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .catalog__form-title {
+    font-size: 24px;
+  }
+  .catalog__form-text {
+    font-size: 16px;
+  }
+  .catalog__form-inputs {
+    gap: 20px;
+  }
+  .catalog__form-input {
+    font-size: 20px;
+  }
+}
+@media (max-width: 540px) {
+  .catalog__title-wrapper {
+    gap: 10px;
+  }
+  .catalog__form-title {
+    font-size: 20px;
+  }
+  .catalog__form-input {
+    font-size: 18px;
+  }
+  .catalog__form-btn {
+    padding: 18px 50px;
+    font-size: 16px;
+  }
+}

@@ -1,0 +1,61 @@
+@import url("./reset.css");
+@import url("./header.css");
+@import url("./hero-section.css");
+@import url("./services.css");
+@import url("./projects.css");
+@import url("./steps.css");
+@import url("./catalog.css");
+@import url("./request.css");
+@import url("./footer.css");
+body {
+  height: 100%;
+  width: 100%;
+  font-size: 100%;
+  line-height: 1.5;
+  font-size: 16px;
+  -ms-text-size-adjust: 100%;
+  -moz-text-size-adjust: 100%;
+  -webkit-text-size-adjust: 100%;
+  font-family: "Roboto", sans-serif;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  background: #d9d9d9;
+  color: #2b2b2b;
+  overflow-x: hidden;
+}
+.container {
+  max-width: 1740px;
+  padding: 0 10px;
+  margin: 0 auto;
+}
+.section {
+  padding: 150px 0;
+}
+.title {
+  font-weight: 300;
+  font-size: 42px;
+  text-transform: uppercase;
+  margin-bottom: 55px;
+}
+.hero__container {
+  padding-top: 250px;
+}
+@media (max-width: 740px) {
+  .hero__container {
+    padding-top: 150px;
+    gap: 25px;
+  }
+  .section {
+    padding: 80px 0;
+  }
+  .title {
+    font-size: 36px;
+    margin-bottom: 25px;
+  }
+}
+@media (max-width: 540px) {
+  .title {
+    font-size: 28px;
+  }
+}
